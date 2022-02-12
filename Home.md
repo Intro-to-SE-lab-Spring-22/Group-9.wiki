@@ -1,5 +1,8 @@
-Welcome to the Group-9 wiki!
+### Group-9
 
-### Documented Meetings:
+### Group Members
 
+### Project Description
+
+### Core Features and User Stories
 

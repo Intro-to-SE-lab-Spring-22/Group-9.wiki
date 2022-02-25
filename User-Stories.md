@@ -1,6 +1,7 @@
 # Core Feature 1: Account
 
 ### User Story 1: Create Account
+short description - feature type, priority, feature, risk, story points
 
 ##### User Sub Stories
 

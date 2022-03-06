@@ -1,59 +1,70 @@
 # Core Feature 1: Account
 
 ### User Story 1: Create Account
-Description:
-Feature type:
-Priority:
-Feature:
-Risk:
-Story points:
-
+As a user, I would like to be able to create a new account so that I can access the software
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 10
 ##### User Sub Stories
-
+The user should be allowed to create a new account from the home page
 ##### Task Breakdown
+* Make a "create an account" page
+* Ask users for a new username that is not already in the database
+* Ask users to create a password for this username
+* Store user's credentials in the database
 
 ### User Story 2: Delete Account
-Description:
-Feature type:
-Priority:
-Feature:
-Risk:
-Story points:
+As a user, I would like to delete my account on the website
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 8
 ##### User Sub Stories
-
+The user should be able to delete their account if they are the verified user of the account
 ##### Task Breakdown
+* Make an easily accessible delete account tab from the home page
+* Ask the user to verify their authorization of the account
+* Ask the user if they want to confirm the deletion process
+* Remove the user's account and information from the database
 
 ### User Story 3: Login
-Description:
-Feature type:
-Priority:
-Feature:
-Risk:
-Story points:
+As a user, I would like to be able to log in and access my account at any time
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 7
 ##### User Sub Stories
-
+The user should be able to enter their username and password to access their account from the login page
 ##### Task Breakdown
+* Create a login page
+* Ask the user to enter their username and password
+* Verify that the username and password match up together in the database
+* Grant the user access to the account
 
 ### User Story 4: Logout
-Description:
-Feature type:
-Priority:
-Feature:
-Risk:
-Story points:
+As a user, I would like to be able to log out of the platform at any time
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 7
 ##### User Sub Stories
-
+Users should be able to easily log out of the platform after using it
 ##### Task Breakdown
+* Have an accessible logout option on the user's main page
+* Confirm that the user wants to logout
+* Redirect the user back to the website's home page
 
 # Core Feature 2: Posting
 
 ### User Story 5: Create Post
-Description:
-Feature type:
-Priority:
-Feature:
-Risk:
-Story points:
+As a user, I would like to be able to create a new post for others to see
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 7
 ##### User Sub Stories
-
+Users should be able to add a new post to their page so others could see
 ##### Task Breakdown
+* Have a "Create a new post" option on the user's main page
+* Add post to the website and allow other verified users access to see

@@ -59,6 +59,10 @@ Users should be able to easily log out of the platform after using it
 
 ### User Story 5: 
 
+##### User Sub Stories
+
+##### Task Breakdown
+
 # Core Feature 3: Posting
 
 ### User Story 6: Create Post

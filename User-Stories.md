@@ -55,9 +55,13 @@ Users should be able to easily log out of the platform after using it
 * Confirm that the user wants to logout
 * Redirect the user back to the website's home page
 
-# Core Feature 2: Posting
+# Core Feature 2: Homepage
 
-### User Story 5: Create Post
+### User Story 5: 
+
+# Core Feature 3: Posting
+
+### User Story 6: Create Post
 As a user, I would like to be able to create a new post for others to see
 * Feature type: Core
 * Priority: High

@@ -3,3 +3,9 @@ Started 9:00am, Ended 10:00am. Created issues and assigned people accordingly.
 
 ### March 9th meeting
 Started 6:00pm, ended 7:30pm. Create account, Login, Logout functions pull request reviewed and committed to main. Updated languages used. Linked to standard CI test. Checked in on progress of other issues.
+
+### April 1st meeting
+Started 7:00pm, ended 8:00 pm. Looked at sprint 3 requirements and started to assign tasks to team members.
+
+###April 6th meeting
+Started 8:30pm ended 9:30 pm. Checked progress and continued work on sprint 3 tasks.

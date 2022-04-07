@@ -7,5 +7,5 @@ Started 6:00pm, ended 7:30pm. Create account, Login, Logout functions pull reque
 ### April 1st meeting
 Started 7:00pm, ended 8:00 pm. Looked at sprint 3 requirements and started to assign tasks to team members.
 
-###April 6th meeting
+### April 6th meeting
 Started 8:30pm ended 9:30 pm. Checked progress and continued work on sprint 3 tasks.

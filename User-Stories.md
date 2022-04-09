@@ -60,10 +60,17 @@ Users should be able to easily log out of the platform after using it
 # Core Feature 2: Homepage
 
 ### User Story 5: 
-
+As a user, I would like to view my homepage to see posts.
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story points: 7
 ##### User Sub Stories
-
+Users should be able to log in to a home page and be able view their timeline.
 ##### Task Breakdown
+* Have a main page to view when logging into the website.
+* Easily see what is on the user's timeline, or what their friends are up to.
+
 
 ***
 # Core Feature 3: Posting
@@ -95,3 +102,19 @@ Users should be able to send a request to another user to become friends with th
 ##### Task Breakdown
 * Have a button specifically for sending a request to be another user's friend
 * Allow the receiver to see this request and accept or deny it
+
+
+***
+# Core Feature 5: Navbar
+
+### User Story 7: Navigate the website
+As a user, I would like to easily navigate through the website via the navbar.
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story Points: 8
+##### User Sub Stories
+Users should be able to see a navbar on their page, and be able to click on actions on the navbar to take them to the named locations.
+##### Task Breakdown
+* Have a button for every location that the user can see
+* Make it accessible at any point on the website while user is logged in

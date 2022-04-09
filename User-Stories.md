@@ -121,7 +121,7 @@ Users should be able to see a navbar on their page, and be able to click on acti
 
 
 ***
-# Core Feature 7: Profile
+# Core Feature 6: Profile
 
 ### User Story 9: Profile
 As a user, I would like view my profile and edit what is on there

@@ -9,3 +9,6 @@ Started 7:00pm, ended 8:00 pm. Looked at sprint 3 requirements and started to as
 
 ### April 6th meeting
 Started 8:30pm ended 9:30 pm. Checked progress and continued work on sprint 3 tasks.
+
+### April 8th meeting
+Started 7:00pm and ended 9:30pm. Final edits and final discussions before we submit sprint 3 and planning for sprint 4.

@@ -55,6 +55,8 @@ Users should be able to easily log out of the platform after using it
 * Confirm that the user wants to logout
 * Redirect the user back to the website's home page
 
+
+***
 # Core Feature 2: Homepage
 
 ### User Story 5: 
@@ -63,6 +65,7 @@ Users should be able to easily log out of the platform after using it
 
 ##### Task Breakdown
 
+***
 # Core Feature 3: Posting
 
 ### User Story 6: Create Post
@@ -76,3 +79,19 @@ Users should be able to add a new post to their page so others could see
 ##### Task Breakdown
 * Have a "Create a new post" option on the user's main page
 * Add post to the website and allow other verified users access to see
+
+
+***
+# Core Feature 4: Friends
+
+### User Story 7: Add a Friend
+As a user, I would like to be able to add a friend in this application
+* Feature type: Core
+* Priority: High
+* Risk: High
+* Story Points: 8
+##### User Sub Stories
+Users should be able to send a request to another user to become friends with them, which should have to be accepted before the request goes through.
+##### Task Breakdown
+* Have a button specifically for sending a request to be another user's friend
+* Allow the receiver to see this request and accept or deny it

@@ -12,3 +12,6 @@ Started 8:30pm ended 9:30 pm. Checked progress and continued work on sprint 3 ta
 
 ### April 8th meeting
 Started 7:00pm and ended 9:30pm. Final edits and final discussions before we submit sprint 3 and planning for sprint 4.
+
+### April 15th meeting
+Started 2:00pm, ended 3:00pm. Checked requirements for Sprint 4 and Group presentation. Divided tasks among members.

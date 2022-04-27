@@ -15,3 +15,6 @@ Started 7:00pm and ended 9:30pm. Final edits and final discussions before we sub
 
 ### April 15th meeting
 Started 2:00pm, ended 3:00pm. Checked requirements for Sprint 4 and Group presentation. Divided tasks among members.
+
+### April 26th meeting
+Started 8:45pm, ended 10:00pm. Worked on requirements for Sprint 4.

@@ -112,7 +112,7 @@ As a user, I would like to easily navigate through the website via the navbar
 * Feature type: Core
 * Priority: High
 * Risk: High
-* Story Points: 8
+* Story Points: 5
 ##### User Sub Stories
 Users should be able to see a navbar on their page, and be able to click on actions on the navbar to take them to the named locations.
 ##### Task Breakdown
